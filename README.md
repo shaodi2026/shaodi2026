@@ -1,6 +1,6 @@
 # Hi, I build automation tools that remove repetitive office work
 
-I publish **62 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,304 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
+I publish **66 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,470 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
 
 专注办公数据自动化与 AI 业务工具的开源开发者。
 
@@ -21,6 +21,8 @@ I publish **62 zero-dependency Python tools** for office data automation, e-comm
 | [file-organizer-automation](https://github.com/xx6708603-sys/file-organizer-automation) | File organization automation: recursive scan, rule-based classification, template batch renaming, SHA-256 duplicate detection, year/month archiving, JSON journal with one-click rollback, dry-run by default. | 53 |
 | [payroll-calculator-lite](https://github.com/xx6708603-sys/payroll-calculator-lite) | Payroll calculator: salary components with overtime at 150%/200%/300%, China monthly individual-income-tax estimation, configurable social-insurance and housing-fund rates with base floors/caps, text and Markdown payslips, monthly department summaries. Estimation tool, not tax filing. | 43 |
 | [task-priority-manager](https://github.com/xx6708603-sys/task-priority-manager) | Task priority manager: Eisenhower quadrant classification, deadline urgency scoring, dependency ordering with cycle detection, daily plan generation with deferral and blocker reports, completion and overdue statistics. | 42 |
+| [expense-approval-kit](https://github.com/xx6708603-sys/expense-approval-kit) | Expense approval workflow: multi-level approval chains, budget pre-reservation, and overspend alerts. | 41 |
+| [backup-automation-tool](https://github.com/xx6708603-sys/backup-automation-tool) | Backup automation: incremental backups, retention policies, and restore drills so restores are verified before you need them. | 38 |
 
 ## AI Customer Service & Sales
 
@@ -31,6 +33,7 @@ I publish **62 zero-dependency Python tools** for office data automation, e-comm
 | [email-automation-kit](https://github.com/xx6708603-sys/email-automation-kit) | Bulk-email workflow rehearsal: mail merge, recipient cleaning, rate-limited simulated send queue, open/click analytics, bounce suppression. Never sends real email. | 57 |
 | [quote-generator-pro](https://github.com/xx6708603-sys/quote-generator-pro) | Sales quoting: product catalog, tiered and threshold discounts, tax-inclusive/exclusive modes with Decimal precision, version comparison, follow-up reminders. | 45 |
 | [appointment-booking-kit](https://github.com/xx6708603-sys/appointment-booking-kit) | Appointment booking toolkit: service catalog with durations, prices and buffers, open-slot generation around working hours and breaks, per-resource conflict detection, cancellation and rescheduling rules with no-show flags, utilization and cancellation statistics. | 62 |
+| [crm-lite](https://github.com/xx6708603-sys/crm-lite) | Lightweight CRM for small sales teams: customer records with tags, follow-up reminders, and sales-funnel statistics. | 39 |
 
 ## AI Content Production
 
@@ -74,8 +77,9 @@ I publish **62 zero-dependency Python tools** for office data automation, e-comm
 | [sqlite-lite](https://github.com/xx6708603-sys/sqlite-lite) | SQL engine subset: hand-written lexer, recursive-descent parser, typed AST, and tree-walking executor. | 106 |
 | [search-engine](https://github.com/xx6708603-sys/search-engine) | In-memory full-text search engine. | 82 |
 | [mini-git](https://github.com/xx6708603-sys/mini-git) | A small implementation of Git's core in pure Python. | 92 |
+| [log-analyzer-pro](https://github.com/xx6708603-sys/log-analyzer-pro) | Log analyzer: multi-format log parsing, error clustering, and spike detection for spotting incidents early. | 48 |
 
-Full catalog with all 62 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
+Full catalog with all 66 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
 
 ## Hire me / buy the packaged versions
 
@@ -99,4 +103,4 @@ Ready-made toolkits (CSV cleaner, backtest starter kit, prompt packs): **[https:
 
 ---
 
-*62 open-source tools · 3,304 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
+*66 open-source tools · 3,470 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
