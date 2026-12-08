@@ -1,6 +1,6 @@
 # Hi, I build automation tools that remove repetitive office work
 
-I publish **69 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,636 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
+I publish **70 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,680 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
 
 专注办公数据自动化与 AI 业务工具的开源开发者。
 
@@ -44,6 +44,7 @@ I publish **69 zero-dependency Python tools** for office data automation, e-comm
 |---|---|---|
 | [prompt-optimizer](https://github.com/xx6708603-sys/prompt-optimizer) | Toolkit for the mechanical parts of prompt engineering: strict templates, deterministic few-shot selection, and scoring. | 124 |
 | [social-post-scheduler](https://github.com/xx6708603-sys/social-post-scheduler) | Multi-platform social post queue planning with scheduling-conflict detection. | 63 |
+| [social-media-analytics-lite](https://github.com/xx6708603-sys/social-media-analytics-lite) | Social media analytics: engagement rates, content ranking, best posting time, and weekly Markdown reports from CSV/JSON post exports. | 44 |
 | [content-calendar-planner](https://github.com/xx6708603-sys/content-calendar-planner) | Creator content calendar: topic library, per-platform publishing slots, holiday awareness, gap analysis, weekly/monthly exports. | 51 |
 
 ## AI Automation & Agents
@@ -82,7 +83,7 @@ I publish **69 zero-dependency Python tools** for office data automation, e-comm
 | [mini-git](https://github.com/xx6708603-sys/mini-git) | A small implementation of Git's core in pure Python. | 92 |
 | [log-analyzer-pro](https://github.com/xx6708603-sys/log-analyzer-pro) | Log analyzer: multi-format log parsing, error clustering, and spike detection for spotting incidents early. | 48 |
 
-Full catalog with all 69 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
+Full catalog with all 70 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
 
 ## Hire me / buy the packaged versions
 
@@ -106,4 +107,4 @@ Ready-made toolkits (CSV cleaner, backtest starter kit, prompt packs): **[https:
 
 ---
 
-*69 open-source tools · 3,636 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
+*70 open-source tools · 3,680 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
