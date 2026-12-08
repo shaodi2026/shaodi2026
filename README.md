@@ -1,6 +1,6 @@
 # Hi, I build automation tools that remove repetitive office work
 
-I publish **66 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,470 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
+I publish **69 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **3,636 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
 
 专注办公数据自动化与 AI 业务工具的开源开发者。
 
@@ -23,6 +23,9 @@ I publish **66 zero-dependency Python tools** for office data automation, e-comm
 | [task-priority-manager](https://github.com/xx6708603-sys/task-priority-manager) | Task priority manager: Eisenhower quadrant classification, deadline urgency scoring, dependency ordering with cycle detection, daily plan generation with deferral and blocker reports, completion and overdue statistics. | 42 |
 | [expense-approval-kit](https://github.com/xx6708603-sys/expense-approval-kit) | Expense approval workflow: multi-level approval chains, budget pre-reservation, and overspend alerts. | 41 |
 | [backup-automation-tool](https://github.com/xx6708603-sys/backup-automation-tool) | Backup automation: incremental backups, retention policies, and restore drills so restores are verified before you need them. | 38 |
+| [data-sync-tool](https://github.com/xx6708603-sys/data-sync-tool) | Incremental CSV/JSON data sync: primary-key diff with content hashing, configurable conflict policies, reconciliation reports, checkpoint resume for large batches. | 44 |
+| [pdf-form-filler](https://github.com/xx6708603-sys/pdf-form-filler) | Batch PDF form filling: define fields and validation rules once, feed CSV/JSON rows, get one printable PDF per row plus a per-row success/failure report. Pure-stdlib PDF 1.4 writer. | 64 |
+| [report-scheduler](https://github.com/xx6708603-sys/report-scheduler) | Scheduled reporting: group-by aggregation of CSV/JSON data into Markdown/CSV reports with daily/weekly/monthly schedules, automatic retries, and run-history summaries. | 58 |
 
 ## AI Customer Service & Sales
 
@@ -79,7 +82,7 @@ I publish **66 zero-dependency Python tools** for office data automation, e-comm
 | [mini-git](https://github.com/xx6708603-sys/mini-git) | A small implementation of Git's core in pure Python. | 92 |
 | [log-analyzer-pro](https://github.com/xx6708603-sys/log-analyzer-pro) | Log analyzer: multi-format log parsing, error clustering, and spike detection for spotting incidents early. | 48 |
 
-Full catalog with all 66 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
+Full catalog with all 69 tools, grouped by category: **[https://xx6708603-sys.github.io/dishaodev-notes/tools.html](https://xx6708603-sys.github.io/dishaodev-notes/tools.html)**
 
 ## Hire me / buy the packaged versions
 
@@ -103,4 +106,4 @@ Ready-made toolkits (CSV cleaner, backtest starter kit, prompt packs): **[https:
 
 ---
 
-*66 open-source tools · 3,470 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
+*69 open-source tools · 3,636 tests · Python 3.11+ · MIT. Tools were developed with AI assistance and verified by automated test suites and independent re-runs before publishing.*
