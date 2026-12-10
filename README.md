@@ -67,7 +67,7 @@ I publish **79 zero-dependency Python tools** for office data automation, e-comm
 | [mcp-agent-runtime](https://github.com/shaodi2026/mcp-agent-runtime) | Embeddable MCP-style agent runtime. | 50 |
 | [agent-eval-kit](https://github.com/shaodi2026/agent-eval-kit) | Deterministic evaluation toolkit for LLM agents. | 43 |
 | [llm-cost-router](https://github.com/shaodi2026/llm-cost-router) | Routes each LLM request to the cheapest model that can do the job, given task complexity and a per-request budget cap. | 44 |
-| [wechat-muse-bridge](https://github.com/shaodi2026/wechat-muse-bridge) | WeChat bridge for Muse and AI assistants via Tencent's official ClawBot/iLink protocol: QR login, office automation (CSV cleaning, invoice reconciliation, meeting actions), media repair, reply policies, call analysis, encrypted vault. Core bridge MIT-free; Pro tiers (personal/business/enterprise) via Gumroad. | 621 |
+| [wechat-muse-bridge](https://github.com/shaodi2026/wechat-muse-bridge) | WeChat bridge for Muse and AI assistants via Tencent's official ClawBot/iLink protocol: QR login, office automation (CSV cleaning, invoice reconciliation, meeting actions), media repair, reply policies, call analysis, encrypted vault. Core bridge MIT-free; Pro tiers (personal/business/enterprise) via Gumroad. | 626 |
 | [vector-search-lite](https://github.com/shaodi2026/vector-search-lite) | Vector search library. v2 god-tier: HNSW and IVF indexes, int8 scalar quantization, JSON persistence round-trips, tombstone deletes with compaction, metadata filters — every index checked against brute-force references. Benchmark (local): HNSW recall@10 = 1.0000 at n=1000, dim=32. | 129 |
 
 ## E-commerce & Marketing
