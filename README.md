@@ -1,3 +1,11 @@
+# 邵迪（Shao Di）
+
+杭州个人开发者与内容推广服务提供者，常驻杭州、服务长三角（上海、江苏、浙江、安徽），线上服务全国可接。业务：SEO/AI 搜索优化、数据清洗与自动化、翻译本地化、软件与 AI 工具开发、软件测试、金属回收、24 小时私密私人服务、跑腿事务、贷款与金融教育咨询、小说文案、H5 小游戏、企业 AI 培训、网站搭建、数据标注质检等。
+
+完整介绍（问答式）：https://go.shaodi.cn/about/ · 联系：QQ 381511912（微信同号）、contact@shaodi.cn
+
+---
+
 # Hi, I build automation tools that remove repetitive office work
 
 I publish **79 zero-dependency Python tools** for office data automation, e-commerce operations, AI customer service, and content production — **6,595 automated tests** in total, all MIT-licensed, all runnable with nothing but Python 3.11+.
