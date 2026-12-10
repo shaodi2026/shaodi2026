@@ -120,7 +120,7 @@ Ready-made toolkits (CSV cleaner, backtest starter kit, prompt packs): **[https:
 - **Custom automation** — bring a recurring spreadsheet/CSV chore; I turn it into a tested, repeatable pipeline.
 - **Data cleaning & reporting** — messy exports in, analysis-ready files and auditable reports out.
 - **AI support bots** — reply drafts grounded in your own documents with citations and human escalation, not a black box.
-- Order through the Fiverr gigs above so payment and delivery stay protected. Bug reports and feature requests are welcome as GitHub issues on each repository.
+- Order through the Contra services above so payment and delivery stay protected. Bug reports and feature requests are welcome as GitHub issues on each repository.
 
 ---
 
