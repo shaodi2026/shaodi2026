@@ -107,11 +107,11 @@ The open-source tools are free. If you want them adapted to your files, your rul
 
 | Service | Price | Order |
 |---|---|---|
-| Data Cleaning — Excel/CSV to analysis-ready files | from $30 | [Fiverr gig](https://www.fiverr.com/dishaodev/clean-your-messy-excel-or-csv-data-and-return-a-tidy-analysis-ready-file-1c14) |
-| AI Workflow Automation — n8n / Make, end to end | from $60 | [Fiverr gig](https://www.fiverr.com/dishaodev/build-your-ai-workflow-automation-with-n8n-or-make-end-to-end-915d) |
-| AI UGC Video Ads — TikTok & Meta product demos | from $40 | [Fiverr gig](https://www.fiverr.com/dishaodev/create-ai-ugc-video-ads-for-tiktok-and-meta-with-ai-avatars) |
-| AI Customer-Support Chatbot — grounded in your own docs | from $80 | [Fiverr gig](https://www.fiverr.com/dishaodev/build-an-ai-customer-support-chatbot-for-your-website-with-your-own-docs) |
-| SEO & AI-Search Articles — optimized for Google and AI answers | packages on Fiverr | [Fiverr gig](https://www.fiverr.com/dishaodev/write-seo-and-ai-search-optimized-articles-for-your-website) |
+| Data Cleaning — Excel/CSV to analysis-ready files | from $30 | [Contra service](https://contra.com/dishaodev/work) |
+| AI Workflow Automation — n8n / Make, end to end | from $60 | [Contra service](https://contra.com/dishaodev/work) |
+| AI UGC Video Ads — TikTok & Meta product demos | from $40 | [Contra service](https://contra.com/dishaodev/work) |
+| AI Customer-Support Chatbot — grounded in your own docs | from $80 | [Contra service](https://contra.com/dishaodev/work) |
+| SEO & AI-Search Articles — optimized for Google and AI answers | packages on Contra | [Contra service](https://contra.com/dishaodev/work) |
 
 Ready-made toolkits (CSV cleaner, backtest starter kit, prompt packs): **[https://dishaodev.gumroad.com](https://dishaodev.gumroad.com)**
 
